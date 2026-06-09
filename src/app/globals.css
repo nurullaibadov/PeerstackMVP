@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-success: var(--success);
+  --color-error: var(--error);
+  --color-warning: var(--warning);
+
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-display: var(--font-outfit), sans-serif;
+}
+
+:root {
+  --background: #f8fafc; /* light slate background */
+  --foreground: #0f172a; /* slate 900 */
+  --card: #ffffff;
+  --card-foreground: #0f172a;
+  --border: #e2e8f0;
+  --primary: #0b192c; /* deep navy */
+  --primary-foreground: #ffffff;
+  --accent: #2563eb; /* electric blue */
+  --accent-foreground: #ffffff;
+  --muted: #64748b;
+  --muted-foreground: #94a3b8;
+  
+  --success: #10b981; /* emerald 500 */
+  --error: #ef4444; /* red 500 */
+  --warning: #f59e0b; /* amber 500 */
+}
+
+.dark {
+  --background: #070c19; /* premium midnight blue */
+  --foreground: #f8fafc;
+  --card: #0f172a; /* slate 900 */
+  --card-foreground: #f8fafc;
+  --border: #1e293b;
+  --primary: #1e293b;
+  --primary-foreground: #ffffff;
+  --accent: #3b82f6; /* brighter electric blue for dark mode */
+  --accent-foreground: #ffffff;
+  --muted: #94a3b8;
+  --muted-foreground: #64748b;
+
+  --success: #10b981;
+  --error: #ef4444;
+  --warning: #f59e0b;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted);
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.dark .glass {
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
